@@ -9,7 +9,7 @@ const words = token.split(" "); // ["Bearer", " Token"]
 const jwttoken = words[1]; // take token inputs
 
 try{
-const decodedValue = jwt.verify(jwttoken, secret);
+const decodedValue = jwt.verify(jwttoken, JWT_SECRET);
 if (decodedValue.username) {
     next();
 }
